@@ -1,0 +1,10 @@
+/.ddev/*.lock
+/.env
+/.composer/cache
+/.idea
+/.vscode
+/vendor
+/public/*
+!/public/.htaccess
+
+/node_modules

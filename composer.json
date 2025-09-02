@@ -1,0 +1,36 @@
+{
+  "name": "yourorg/typo3-site",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "typo3/minimal": "^13.0",
+    "typo3/cms-base-distribution": "^13.0",
+    "typo3/cms-core": "^13.4",
+    "typo3/cms-rte-ckeditor": "^13.0",
+    "typo3/cms-fluid-styled-content": "^13.0",
+    "typo3/cms-backend": "^13.0",
+    "typo3/cms-belog": "^13.0",
+    "typo3/cms-beuser": "^13.0",
+    "typo3/cms-setup": "^13.0",
+    "helhum/typo3-console": "^8.2",
+    "helhum/dotenv-connector": "^3.0",
+    "helhum/typo3-config-handling": "^2.1"
+  },
+  "autoload": {
+    "psr-4": { "YourOrg\\SitePackage\\": "packages/site_package/Classes/" }
+  },
+  "scripts": {
+    "post-create-project-cmd": [
+      "mkdir -p packages",
+      "echo 'Run `make init` to finish setup'"
+    ]
+  },
+  "config": {
+    "allow-plugins": {
+      "typo3/cms-composer-installers": true,
+      "typo3/class-alias-loader": true,
+      "helhum/dotenv-connector": true,
+      "composer/installers": true
+    }
+  }
+}
